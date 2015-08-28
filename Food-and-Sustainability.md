@@ -36,6 +36,8 @@ Some questions, topics and issues:
 
 * http://world.openfoodfacts.org/data
 
+* There's a long list of links at [Nesta's Open Food Data list](https://docs.google.com/document/d/1Gn10YQ1LKXXpAfBLdUjpbKvF-oKNMbN8Km3S94pU0Ak/edit?pli=1#heading=h.t85l1muj3oih)
+
 ## Food Consumption and sustainability
 
 Dr Fiona Borthwick, Behaviour Change and Innovation Research Group, Scotland’s Rural College
