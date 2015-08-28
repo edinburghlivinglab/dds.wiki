@@ -32,7 +32,7 @@ Some questions, topics and issues:
 
 * [Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus
 
-* [Food Sharing Edinburgh](https://foodsharingedinburgh.wordpress.com)
+* [Food Sharing Edinburgh](https://foodsharingedinburgh.wordpress.com) aims to reduce food waste by creating an internet platform to share surplus food from households and reduce waste. 
 
 * [Edinburgh Community Food](http://www.edinburghcommunityfood.org.uk)
 
