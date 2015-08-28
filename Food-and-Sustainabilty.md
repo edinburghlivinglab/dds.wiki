@@ -1,6 +1,6 @@
 ## DDS: Focussing on Food
 
-DDS projects for AY 2015/16 will focus on the topic of food consumption and sustainability within the University. 
+DDS projects for AY 2015/16 will focus on the topic of *food and sustainability* within the University. 
 
 Some questions, topics and issues:
 
@@ -30,7 +30,11 @@ Some questions, topics and issues:
 * [Food Researchers in Edinburgh (FRIED)](http://www.sps.ed.ac.uk/research/research_centres/cross_school_research_clusters/food_researchers_in_edinburgh_fried)
 * [Edinburgh Students' Coalition Against Poverty (ESCAPE)](https://www.facebook.com/edinburghescape) coordinates a monthly collection for the local food bank with the Trussell Trust. See [YouTube video](https://www.youtube.com/watch?v=_BO17KqaR2M) 
 
-* [Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus 
+* [Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus
+
+## Food Data
+
+* http://world.openfoodfacts.org/data
 
 ## Food Consumption and sustainability
 
