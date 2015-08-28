@@ -4,7 +4,7 @@ DDS projects for AY 2015/16 will focus on the topic of food consumption and sust
 
 Some questions, topics and issues:
 
-* What are the main patterns of food consumption by students and how are the influenced by factors such as:
+* What are the main patterns of food consumption by students and how are they influenced by factors such as the following?
 
   * the prepared food available on the University's campuses
   * access to food providers outside the University
@@ -23,7 +23,9 @@ Some questions, topics and issues:
 
 * How does consumption of food and drink by students impact on their physical, mental and emotional wellbeing?
 
-## Links and Resources
+* What is the contribution to food sustainability made by student-led initiatives, and how could they be made more effective?
+
+## Current Food-related Initiatives 
 
 * [Food Researchers in Edinburgh (FRIED)](http://www.sps.ed.ac.uk/research/research_centres/cross_school_research_clusters/food_researchers_in_edinburgh_fried)
 * [Edinburgh Students' Coalition Against Poverty (ESCAPE)](https://www.facebook.com/edinburghescape) coordinates a monthly collection for the local food bank with the Trussell Trust. See [YouTube video](https://www.youtube.com/watch?v=_BO17KqaR2M) 
