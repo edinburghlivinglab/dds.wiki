@@ -1,6 +1,6 @@
 ## DDS: Focussing on Food
 
-DDS projects for AY 2015/16 will focus on the topic of *food and sustainability* within the University. 
+[Data, Design and Society (DDS)](http://www.drps.ed.ac.uk/15-16/dpt/cxinfr08024.htm) is a 20pt Level 8 course which will provide students with a practice-based approach to social innovation, using basic concepts and tools for data analysis and design thinking. By engaging in a team-based interdisciplinary project, you will address a contemporary social challenge that involves collecting, processing and analysing data as part of designing a prototype 'intervention'. DDS projects for AY 2015/16 will focus on the topic of *food and sustainability* within the University. 
 
 Some questions, topics and issues:
 
