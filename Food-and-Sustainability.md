@@ -32,11 +32,14 @@ Some questions, topics and issues:
 
 * [Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus
 
+Also interesting initiatives are reported at the Nesta [Waste Reduction Challenge](http://www.nesta.org.uk/news/waste-reduction-challenge-prize-finalists)
+
 ## Food Data
 
 * http://world.openfoodfacts.org/data
 
-* There's a long list of links at [Nesta's Open Food Data list](https://docs.google.com/document/d/1Gn10YQ1LKXXpAfBLdUjpbKvF-oKNMbN8Km3S94pU0Ak/edit?pli=1#heading=h.t85l1muj3oih)
+* Nesta's [Food Open Data Challenge](http://www.nesta.org.uk/project/the-open-data-challenge-series/food-open-data-challenge) has provided a document with almost 50 links to [food datasets](https://docs.google.com/document/d/1Gn10YQ1LKXXpAfBLdUjpbKvF-oKNMbN8Km3S94pU0Ak/edit?pli=1#heading=h.t85l1muj3oih)
+ 
 
 ## Food Consumption and sustainability
 
