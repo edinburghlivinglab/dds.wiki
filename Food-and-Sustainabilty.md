@@ -1,8 +1,8 @@
 ## Food and Sustainability
 
-DDS projects for AY 2015/16 will focus on the topic of food consumption and sustainability within the University. Questions, topics and issues:
+DDS projects for AY 2015/16 will focus on the topic of food consumption and sustainability within the University. 
 
-
+Some questions, topics and issues:
 
 * What are the main patterns of food consumption by students and how are the influenced by factors such as:
 
