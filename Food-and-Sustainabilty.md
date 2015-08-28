@@ -1,5 +1,27 @@
-## Food Issues
+## Food and Sustainability
 
+DDS projects for AY 2015/16 will focus on the topic of food consumption and sustainability within the University. Questions, topics and issues:
+
+
+
+* What are the main patterns of food consumption by students and how are the influenced by factors such as:
+
+  * the prepared food available on the University's campuses
+  * access to food providers outside the University
+  * access to cooking facilities
+  * home background, cultural identity, etc
+  * peer group solidarity
+  * daily schedules (include timetabling)
+
+* What are the energy and waste costs associated with food consumption within the University? Can we look at the whole lifecycle of major food items?
+
+* To what extent do organised / catered events influence food consumption (e.g. Fresher's Week)?
+
+* What is the contribution of Edinburgh First to the University food 'ecosystem'? (Can we get data from Chili UPay? Other data about food retail and provision within the University?)
+
+* How does the presence of students from different cultural and ethnic backgrounds affect the availability of food across different communities in the city?
+
+* How does consumption of food and drink by students impact on their physical, mental and emotional wellbeing?
 
 ## Links and Resources
 
