@@ -1,4 +1,4 @@
-## Food and Sustainability
+## DDS: Focussing on Food
 
 DDS projects for AY 2015/16 will focus on the topic of food consumption and sustainability within the University. 
 
