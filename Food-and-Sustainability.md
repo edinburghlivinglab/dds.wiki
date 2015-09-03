@@ -36,7 +36,7 @@
 
 * [Edinburgh Community Food](http://www.edinburghcommunityfood.org.uk)
 
-* [Healthy University Initiative](http://www.ed.ac.uk/staff-students/staff/enhancing-student-experience/initiatives/sep/healthy-university/whos-involved)
+* [Edinburgh Healthy University Initiative](http://www.ed.ac.uk/staff-students/staff/enhancing-student-experience/initiatives/sep/healthy-university/whos-involved)
 
 Also interesting initiatives are reported at the Nesta [Waste Reduction Challenge](http://www.nesta.org.uk/news/waste-reduction-challenge-prize-finalists)
 
