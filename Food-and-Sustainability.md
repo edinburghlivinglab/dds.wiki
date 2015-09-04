@@ -38,7 +38,19 @@
 
 * [Edinburgh Healthy University Initiative](http://www.ed.ac.uk/staff-students/staff/enhancing-student-experience/initiatives/sep/healthy-university/whos-involved)
 
+* [Seasoned Students initiative at University of Aberdeen](https://twitter.com/seasonedstudent?lang=en-gb
+http://theseasonedstudent.com/)
+
+* [Link to new Sociology course on food convened by Isabelle Darmon & Niamh Moore] (http://www.drps.ed.ac.uk/15-16/dpt/cxscil10081.htm)
+
+* [Edible Edinburgh- Marisa Wilson sits on steering committee] (http://www.edible-edinburgh.org/)
+
+* [Fife Diet - Mike Small has done teaching for Ronan Bolton & Steve Yearley previously] (http://fifediet.co.uk/)
+
 Also interesting initiatives are reported at the Nesta [Waste Reduction Challenge](http://www.nesta.org.uk/news/waste-reduction-challenge-prize-finalists)
+
+
+
 
 ## Food Data
 
