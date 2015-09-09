@@ -47,6 +47,8 @@ http://theseasonedstudent.com/)
 
 * [Fife Diet - Mike Small has done teaching for Ronan Bolton & Steve Yearley previously] (http://fifediet.co.uk/)
 
+* [Mr Seel's Garden (Liverpool)](http://www.mrseelsgarden.org)
+
 Also interesting initiatives are reported at the Nesta [Waste Reduction Challenge](http://www.nesta.org.uk/news/waste-reduction-challenge-prize-finalists)
 
 
