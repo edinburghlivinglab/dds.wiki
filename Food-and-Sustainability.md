@@ -25,9 +25,10 @@
 
 * What is the contribution to food sustainability made by student-led initiatives, and how could they be made more effective?
 
-## Current Food-related Initiatives 
+## Local(-ish) Food-related Initiatives 
 
 * [Food Researchers in Edinburgh (FRIED)](http://www.sps.ed.ac.uk/research/research_centres/cross_school_research_clusters/food_researchers_in_edinburgh_fried)
+
 * [Edinburgh Students' Coalition Against Poverty (ESCAPE)](https://www.facebook.com/edinburghescape) coordinates a monthly collection for the local food bank with the Trussell Trust. See [YouTube video](https://www.youtube.com/watch?v=_BO17KqaR2M) 
 
 * [Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus
@@ -41,11 +42,11 @@
 * [Seasoned Students initiative at University of Aberdeen](https://twitter.com/seasonedstudent?lang=en-gb
 http://theseasonedstudent.com/)
 
-* [Link to new Sociology course on food convened by Isabelle Darmon & Niamh Moore] (http://www.drps.ed.ac.uk/15-16/dpt/cxscil10081.htm)
+* [Undergraduate Course: The social life of food(SCIL10081)](http://www.drps.ed.ac.uk/15-16/dpt/cxscil10081.htm) &mdash; new Sociology course on food convened by Isabelle Darmon & Niamh Moore
 
-* [Edible Edinburgh- Marisa Wilson sits on steering committee] (http://www.edible-edinburgh.org/)
+* [Edible Edinburgh] (http://www.edible-edinburgh.org/) &mdash; Marisa Wilson sits on steering committee
 
-* [Fife Diet - Mike Small has done teaching for Ronan Bolton & Steve Yearley previously] (http://fifediet.co.uk/)
+* [Fife Diet] (http://fifediet.co.uk/) &mdash; Mike Small has done teaching for Ronan Bolton & Steve Yearley previously
 
 * [Mr Seel's Garden (Liverpool)](http://www.mrseelsgarden.org)
 
@@ -54,9 +55,11 @@ Also interesting initiatives are reported at the Nesta [Waste Reduction Challeng
 
 
 
-## Food Data
+## Food Data and Research Sources
 
-Nesta's [Food Open Data Challenge](http://www.nesta.org.uk/project/the-open-data-challenge-series/food-open-data-challenge) has provided a document with almost 50 links to [food datasets](https://docs.google.com/document/d/1Gn10YQ1LKXXpAfBLdUjpbKvF-oKNMbN8Km3S94pU0Ak/edit?pli=1#heading=h.t85l1muj3oih)
+* Nesta's [Food Open Data Challenge](http://www.nesta.org.uk/project/the-open-data-challenge-series/food-open-data-challenge) has provided a document with almost 50 links to [food datasets](https://docs.google.com/document/d/1Gn10YQ1LKXXpAfBLdUjpbKvF-oKNMbN8Km3S94pU0Ak/edit?pli=1#heading=h.t85l1muj3oih)
+
+* The Food Climate Research Network's [list of food chain research resources](http://www.fcrn.org.uk/research-library/food-chain-stage-categories) 
  
 
 ## Food Consumption and sustainability
